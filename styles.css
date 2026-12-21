@@ -54,6 +54,16 @@ nav a:hover{color:var(--rust);text-decoration:underline;text-underline-offset:5p
 .translate dt{color:#d5dfda}
 .translate dd{margin:0;font:500 clamp(1.25rem,2.4vw,1.6rem)/1.25 "Source Serif 4",Georgia,serif}
 
+.fit{list-style:none;margin:0;padding:0;font:500 clamp(1.25rem,2.4vw,1.55rem)/1.35 "Source Serif 4",Georgia,serif}
+.fit li{padding:18px 0;border-top:1px solid var(--line)}
+.fit li:last-child{border-bottom:1px solid var(--line)}
+.follow{padding-top:0}
+.tell{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;color:#d5dfda}
+.tell b{display:block;margin-bottom:10px;color:#fff;font:600 1.5rem/1.2 "Source Serif 4",Georgia,serif}
+.next{margin:12px 0 0;padding-left:1.3em}
+.next li{padding:4px 0}
+#contact h3{margin-top:28px}
+
 .weeks{list-style:none;margin:44px 0 0;padding:0}
 .weeks li{display:grid;grid-template-columns:92px minmax(0,1.5fr) minmax(0,1fr);gap:8px 32px;padding:26px 0;border-top:1px solid var(--line)}
 .weeks li:last-child{border-bottom:1px solid var(--line)}
@@ -95,6 +105,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   .hero img{max-width:340px}
   .weeks li{grid-template-columns:minmax(0,1fr)}
   .translate dl div{grid-template-columns:minmax(0,1fr)}
+  .tell{grid-template-columns:minmax(0,1fr)}
   nav{width:100%;justify-content:space-between;gap:0 8px}
   nav a{font-size:.94rem}
   html{scroll-padding-top:110px}
