@@ -15,4 +15,3 @@ Add the custom domain there last. GitHub creates the `CNAME` file itself.
 Before switching the domain:
 
 1. Send yourself a test message from the GitHub address.
-2. Replace `images/doc-hazzard.jpg` with the original photo, using the same file name.
