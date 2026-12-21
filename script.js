@@ -7,10 +7,6 @@ document.querySelectorAll('[data-topic]').forEach(link =>
 
 form.addEventListener('submit', async event => {
   event.preventDefault();
-  if (form.action.includes('YOUR_FORM_ID')) {
-    status.textContent = "This form isn't connected yet, so nothing was sent.";
-    return;
-  }
   const button = form.querySelector('button');
   button.disabled = true;
   status.textContent = 'Sending…';

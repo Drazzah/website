@@ -125,8 +125,9 @@
       <h2>Let's talk</h2>
       <p>Tell me a little about where you are in your transition, and I'll reply to set up a first session. If you're here about my writing, or just want to say hello, that's welcome too.</p>
     </div>
-    <!-- Replace YOUR_FORM_ID with the ID from your Formspree form. -->
-    <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <!-- Messages go to Formspree, which emails them to Doc Hazzard. -->
+    <form id="form" action="https://formspree.io/f/mkjbqyez" method="POST">
+      <input type="hidden" name="_subject" value="New message from doc-hazzard.com">
       <div class="trap" aria-hidden="true"><label>Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
       <label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
       <label for="email">Your email<input id="email" name="email" type="email" autocomplete="email" required></label>

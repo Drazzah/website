@@ -14,6 +14,5 @@ Add the custom domain there last. GitHub creates the `CNAME` file itself.
 
 Before switching the domain:
 
-1. Create a form at formspree.io and replace `YOUR_FORM_ID` in `index.html` with its ID.
-2. Send yourself a test message from the GitHub address.
-3. Replace `images/doc-hazzard.jpg` with the original photo, using the same file name.
+1. Send yourself a test message from the GitHub address.
+2. Replace `images/doc-hazzard.jpg` with the original photo, using the same file name.
