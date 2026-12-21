@@ -1,9 +1,8 @@
 const form = document.getElementById('form');
 const status = document.getElementById('status');
 
-// Links marked data-topic preselect the matching form topic.
-document.querySelectorAll('[data-topic]').forEach(link =>
-  link.addEventListener('click', () => { form.topic.value = link.dataset.topic; }));
+// The writing page links here with ?topic=writing, which preselects that topic.
+if (new URLSearchParams(location.search).get('topic') === 'writing') form.topic.value = 'My writing';
 
 form.addEventListener('submit', async event => {
   event.preventDefault();
